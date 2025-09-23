@@ -15,9 +15,9 @@
 ### 🧠 About Me:
 
 - 🔭 I’m currently working on: E-Commerce System
-- 🛠️ Projects I've done: Inventory Management System, Task Manager, Portfolio, Typing speed test, weather app, Dental Clinic website and so on.
+- 🛠️ Projects I've done: Inventory Management System, School Management Backend, E-commerce Backend, Task Manager, Portfolio, Typing speed test, weather app, Dental Clinic website and so on.
 - 🌱 I’m learning advanced backend and performance optimization & React.js
-- 💬 Ask me about: Node.js, Express.js, MongoDB, React.js
+- 💬 Ask me about: Node.js, Express.js,Nest.js, MongoDB, SQL, React.js
 - 🚀 I love solving real-world problems through code
 - 🧘 I believe in discipline, growth mindset, and consistency
 - ⚡ **Fun Fact:** Every Error is a step of stair towards success, So feel the excitment of it and build the future.
