@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="194" viewBox="0 0 840 194">
+  <defs>
+    <linearGradient id="bg0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1a2e"/><stop offset="1" stop-color="#07080c"/></linearGradient>
+    <radialGradient id="ga0" cx="8%" cy="0%" r="75%"><stop offset="0" stop-color="#34d399" stop-opacity="0.16"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gb0" cx="100%" cy="100%" r="70%"><stop offset="0" stop-color="#60a5fa" stop-opacity="0.14"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/></radialGradient>
+    <linearGradient id="st0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399" stop-opacity=".55"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#60a5fa" stop-opacity=".5"/></linearGradient>
+    
+  </defs>
+  <g transform="translate(0 0)">
+    <rect width="410" height="194" rx="14" fill="url(#bg0)"/>
+    
+    <rect width="410" height="194" rx="14" fill="url(#ga0)"/>
+    <rect width="410" height="194" rx="14" fill="url(#gb0)"/>
+    <rect x=".75" y=".75" width="408.5" height="192.5" rx="13.25" fill="none" stroke="url(#st0)" stroke-width="1.5"/>
+  </g>
+  <defs>
+    <linearGradient id="bg430" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1a2e"/><stop offset="1" stop-color="#07080c"/></linearGradient>
+    <radialGradient id="ga430" cx="8%" cy="0%" r="75%"><stop offset="0" stop-color="#34d399" stop-opacity="0.16"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gb430" cx="100%" cy="100%" r="70%"><stop offset="0" stop-color="#60a5fa" stop-opacity="0.14"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/></radialGradient>
+    <linearGradient id="st430" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399" stop-opacity=".55"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#60a5fa" stop-opacity=".5"/></linearGradient>
+    
+  </defs>
+  <g transform="translate(430 0)">
+    <rect width="410" height="194" rx="14" fill="url(#bg430)"/>
+    
+    <rect width="410" height="194" rx="14" fill="url(#ga430)"/>
+    <rect width="410" height="194" rx="14" fill="url(#gb430)"/>
+    <rect x=".75" y=".75" width="408.5" height="192.5" rx="13.25" fill="none" stroke="url(#st430)" stroke-width="1.5"/>
+  </g>
+  <circle cx="28" cy="38" r="5" fill="#34d399"/>
+  <text x="42" y="43" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">Tested with</text>
+  <rect x="22" y="66" width="93" height="28" rx="14" fill="#34d399" fill-opacity=".08" stroke="#34d399" stroke-opacity=".4"/>
+    <text x="34" y="84.5" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" textLength="69" lengthAdjust="spacingAndGlyphs">Playwright</text><rect x="123" y="66" width="141" height="28" rx="14" fill="#34d399" fill-opacity=".08" stroke="#34d399" stroke-opacity=".4"/>
+    <text x="135" y="84.5" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" textLength="117" lengthAdjust="spacingAndGlyphs">Page Object Model</text><rect x="272" y="66" width="72" height="28" rx="14" fill="#34d399" fill-opacity=".08" stroke="#34d399" stroke-opacity=".4"/>
+    <text x="284" y="84.5" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" textLength="48" lengthAdjust="spacingAndGlyphs">Postman</text><rect x="22" y="104" width="65" height="28" rx="14" fill="#34d399" fill-opacity=".08" stroke="#34d399" stroke-opacity=".4"/>
+    <text x="34" y="122.5" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" textLength="41" lengthAdjust="spacingAndGlyphs">Newman</text><rect x="95" y="104" width="100" height="28" rx="14" fill="#34d399" fill-opacity=".08" stroke="#34d399" stroke-opacity=".4"/>
+    <text x="107" y="122.5" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" textLength="76" lengthAdjust="spacingAndGlyphs">JSON Schema</text><rect x="203" y="104" width="128" height="28" rx="14" fill="#34d399" fill-opacity=".08" stroke="#34d399" stroke-opacity=".4"/>
+    <text x="215" y="122.5" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" textLength="104" lengthAdjust="spacingAndGlyphs">SQL data checks</text><rect x="22" y="142" width="52" height="28" rx="14" fill="#34d399" fill-opacity=".08" stroke="#34d399" stroke-opacity=".4"/>
+    <text x="34" y="160.5" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" textLength="28" lengthAdjust="spacingAndGlyphs">Jest</text><rect x="82" y="142" width="65" height="28" rx="14" fill="#34d399" fill-opacity=".08" stroke="#34d399" stroke-opacity=".4"/>
+    <text x="94" y="160.5" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" textLength="41" lengthAdjust="spacingAndGlyphs">Pactum</text><rect x="155" y="142" width="134" height="28" rx="14" fill="#34d399" fill-opacity=".08" stroke="#34d399" stroke-opacity=".4"/>
+    <text x="167" y="160.5" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" textLength="110" lengthAdjust="spacingAndGlyphs">Security testing</text>
+  <circle cx="458" cy="38" r="5" fill="#60a5fa"/>
+  <text x="472" y="43" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">Built with</text>
+  <rect x="452" y="66" width="93" height="28" rx="14" fill="#60a5fa" fill-opacity=".08" stroke="#60a5fa" stroke-opacity=".4"/>
+    <text x="464" y="84.5" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" textLength="69" lengthAdjust="spacingAndGlyphs">TypeScript</text><rect x="553" y="66" width="72" height="28" rx="14" fill="#60a5fa" fill-opacity=".08" stroke="#60a5fa" stroke-opacity=".4"/>
+    <text x="565" y="84.5" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" textLength="48" lengthAdjust="spacingAndGlyphs">Node.js</text><rect x="633" y="66" width="65" height="28" rx="14" fill="#60a5fa" fill-opacity=".08" stroke="#60a5fa" stroke-opacity=".4"/>
+    <text x="645" y="84.5" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" textLength="41" lengthAdjust="spacingAndGlyphs">NestJS</text><rect x="706" y="66" width="72" height="28" rx="14" fill="#60a5fa" fill-opacity=".08" stroke="#60a5fa" stroke-opacity=".4"/>
+    <text x="718" y="84.5" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" textLength="48" lengthAdjust="spacingAndGlyphs">Express</text><rect x="452" y="104" width="59" height="28" rx="14" fill="#60a5fa" fill-opacity=".08" stroke="#60a5fa" stroke-opacity=".4"/>
+    <text x="464" y="122.5" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" textLength="35" lengthAdjust="spacingAndGlyphs">React</text><rect x="519" y="104" width="72" height="28" rx="14" fill="#60a5fa" fill-opacity=".08" stroke="#60a5fa" stroke-opacity=".4"/>
+    <text x="531" y="122.5" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" textLength="48" lengthAdjust="spacingAndGlyphs">Next.js</text><rect x="599" y="104" width="79" height="28" rx="14" fill="#60a5fa" fill-opacity=".08" stroke="#60a5fa" stroke-opacity=".4"/>
+    <text x="611" y="122.5" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" textLength="55" lengthAdjust="spacingAndGlyphs">Tailwind</text><rect x="686" y="104" width="93" height="28" rx="14" fill="#60a5fa" fill-opacity=".08" stroke="#60a5fa" stroke-opacity=".4"/>
+    <text x="698" y="122.5" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" textLength="69" lengthAdjust="spacingAndGlyphs">PostgreSQL</text><rect x="452" y="142" width="65" height="28" rx="14" fill="#60a5fa" fill-opacity=".08" stroke="#60a5fa" stroke-opacity=".4"/>
+    <text x="464" y="160.5" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" textLength="41" lengthAdjust="spacingAndGlyphs">Prisma</text><rect x="525" y="142" width="65" height="28" rx="14" fill="#60a5fa" fill-opacity=".08" stroke="#60a5fa" stroke-opacity=".4"/>
+    <text x="537" y="160.5" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" textLength="41" lengthAdjust="spacingAndGlyphs">Docker</text><rect x="598" y="142" width="121" height="28" rx="14" fill="#60a5fa" fill-opacity=".08" stroke="#60a5fa" stroke-opacity=".4"/>
+    <text x="610" y="160.5" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" textLength="97" lengthAdjust="spacingAndGlyphs">GitHub Actions</text>
+</svg>

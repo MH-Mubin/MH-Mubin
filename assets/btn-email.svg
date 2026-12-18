@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="38" viewBox="0 0 110 38">
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121c30"/><stop offset="1" stop-color="#090b11"/></linearGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399" stop-opacity=".6"/><stop offset="1" stop-color="#60a5fa" stop-opacity=".45"/></linearGradient>
+  </defs>
+  <rect x=".75" y=".75" width="108.5" height="36.5" rx="18.25" fill="url(#b)" stroke="url(#s)" stroke-width="1.5"/>
+  <g transform="translate(14 11)"><g fill="none" stroke="#eef2f7" stroke-width="1.5" stroke-linejoin="round"><rect x="1.5" y="3" width="13" height="10" rx="2"/><path d="M2 4l6 5 6-5"/></g></g>
+  <text x="39" y="24" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" textLength="37" lengthAdjust="spacingAndGlyphs">Email</text>
+  <text x="84" y="24" fill="#7f8a9c" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13">↗</text>
+</svg>

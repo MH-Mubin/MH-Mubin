@@ -1,0 +1,28 @@
+name: languages-card
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 1 * * *"
+jobs:
+  languages:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Redraw the languages card
+        run: node scripts/languages.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if it changed
+        run: |
+          if git diff --quiet -- assets/languages.svg; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/languages.svg
+          git commit -m "chore: update languages card"
+          git pull --rebase
+          git push
