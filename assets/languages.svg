@@ -11,13 +11,13 @@
   <rect x=".75" y=".75" width="838.5" height="160.5" rx="13.25" fill="none" stroke="url(#st)" stroke-width="1.5"/>
   <text x="28" y="40" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">Most used languages</text>
   <text x="812" y="40" text-anchor="end" fill="#7f8a9c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">public repositories</text>
-  <rect x="28.0" y="64" width="509.8" height="10" rx="3" fill="#facc15"/><rect x="540.8" y="64" width="130.9" height="10" rx="3" fill="#3b82f6"/><rect x="674.7" y="64" width="62.1" height="10" rx="3" fill="#f87171"/><rect x="739.7" y="64" width="58.1" height="10" rx="3" fill="#a78bfa"/><rect x="800.8" y="64" width="6.7" height="10" rx="3" fill="#2dd4bf"/><rect x="810.5" y="64" width="3.0" height="10" rx="3" fill="#fb923c"/>
+  <rect x="28.0" y="64" width="509.3" height="10" rx="3" fill="#facc15"/><rect x="540.3" y="64" width="131.9" height="10" rx="3" fill="#3b82f6"/><rect x="675.2" y="64" width="61.7" height="10" rx="3" fill="#f87171"/><rect x="739.9" y="64" width="58.0" height="10" rx="3" fill="#a78bfa"/><rect x="800.9" y="64" width="6.6" height="10" rx="3" fill="#2dd4bf"/><rect x="810.5" y="64" width="3.0" height="10" rx="3" fill="#fb923c"/>
   <circle cx="33.0" cy="104" r="4.5" fill="#facc15"/>
   <text x="44.0" y="108.5" fill="#a3adbd" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5">JavaScript</text>
-  <text x="28.0" y="136" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">65.4%</text>
+  <text x="28.0" y="136" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">65.3%</text>
   <circle cx="163.7" cy="104" r="4.5" fill="#3b82f6"/>
   <text x="174.7" y="108.5" fill="#a3adbd" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5">TypeScript</text>
-  <text x="158.7" y="136" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">17.1%</text>
+  <text x="158.7" y="136" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">17.2%</text>
   <circle cx="294.3" cy="104" r="4.5" fill="#f87171"/>
   <text x="305.3" y="108.5" fill="#a3adbd" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12.5">HTML</text>
   <text x="289.3" y="136" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">8.3%</text>
