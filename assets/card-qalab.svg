@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="834" height="184" viewBox="0 0 834 184">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1a2e"/><stop offset="1" stop-color="#07080c"/></linearGradient>
+    <radialGradient id="ga" cx="8%" cy="0%" r="75%"><stop offset="0" stop-color="#34d399" stop-opacity=".16"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gb" cx="100%" cy="100%" r="70%"><stop offset="0" stop-color="#60a5fa" stop-opacity=".14"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/></radialGradient>
+    <linearGradient id="st" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399" stop-opacity=".55"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#60a5fa" stop-opacity=".5"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="834" height="184" rx="14" fill="url(#bg)"/>
+  <rect width="834" height="184" rx="14" fill="url(#ga)"/>
+  <rect width="834" height="184" rx="14" fill="url(#gb)"/>
+  <rect x=".75" y=".75" width="832.5" height="182.5" rx="13.25" fill="none" stroke="url(#st)" stroke-width="1.5"/>
+  <rect x="24" y="24" width="56" height="3" rx="1.5" fill="url(#ac)"/>
+  <text x="24" y="48" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1">QA PROJECT · OPEN SOURCE · TESTED ON EVERY PUSH</text>
+  <text x="24" y="84" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="26" font-weight="700">QA Lab</text>
+  <text x="24" y="107" fill="#a3adbd" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="14">A wallet app tested at every layer</text>
+  <text x="24" y="131" fill="#8b96a8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Playwright · Pactum + Ajv · Newman · Jest · Docker · GitHub Actions</text>
+  <text x="400" y="84" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="700">261</text>
+  <text x="400" y="106" fill="#a3adbd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">tests passing</text>
+  <text x="508" y="84" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="700">5</text>
+  <text x="508" y="106" fill="#a3adbd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">browsers &amp; phones</text>
+  <text x="648" y="84" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="700">8/8</text>
+  <text x="648" y="106" fill="#a3adbd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">seeded faults detected</text>
+  <path d="M24 148H810" stroke="#fff" stroke-opacity=".1"/>
+  <text x="24" y="170" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">View the code and the live test report  ↗</text>
+</svg>

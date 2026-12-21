@@ -17,6 +17,8 @@
 
 <h3 align="center">Featured work</h3>
 
+<p align="center"><a href="https://github.com/MH-Mubin/qa-lab"><img src="assets/card-qalab.svg" width="100%" alt="QA Lab: a wallet app tested at every layer, on five browsers and phones, with 8 of 8 seeded faults detected. View the code and the live test report." /></a></p>
+
 <p align="center"><a href="https://fiesta-trading.malaysiawest.cloudapp.azure.com/"><img src="assets/card-ecommerce.svg" width="33.09%" alt="Full-stack e-commerce platform: storefront and admin portal. View the live site." /></a><a href="https://www.mh-mubin.me/#projects"><img src="assets/card-company.svg" width="33.8%" alt="7+ company projects tested at Avian BPO &amp; IT. Read the case studies." /></a><a href="https://www.mh-mubin.me/#projects"><img src="assets/card-api.svg" width="33.09%" alt="API testing framework: Postman and Newman regression." /></a></p>
 
 <p align="center">
