@@ -17,7 +17,7 @@
   <rect x="20" y="20" width="56" height="3" rx="1.5" fill="url(#ac)"/>
   <text x="20" y="44" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1">SQA · COMPANY WORK</text>
   <text x="20" y="72" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" textLength="163" lengthAdjust="spacingAndGlyphs">7+ Company Projects</text>
-  <text x="20" y="95" fill="#a3adbd" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13">Tested at Avian BPO &amp; IT</text>
+  <text x="20" y="95" fill="#a3adbd" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13">Professional SQA work</text>
   <path d="M20 112H252" stroke="#fff" stroke-opacity=".1"/>
   <text x="20" y="135" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Read case studies  ↗</text>
 </svg>
