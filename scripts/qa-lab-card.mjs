@@ -36,7 +36,7 @@ const draw = (passed) => `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" h
   <text x="24" y="48" fill="#34d399" font-family="${MONO}" font-size="11" letter-spacing="1">QA PROJECT · OPEN SOURCE · TESTED ON EVERY PUSH</text>
   <text x="24" y="84" fill="#eef2f7" font-family="${SANS}" font-size="26" font-weight="700">QA Lab</text>
   <text x="24" y="107" fill="#a3adbd" font-family="${SANS}" font-size="14">A wallet app tested at every layer</text>
-  <text x="24" y="131" fill="#8b96a8" font-family="${MONO}" font-size="11">Playwright · Pactum + Ajv · Newman · Jest · Docker · GitHub Actions</text>
+  <text x="24" y="131" fill="#8b96a8" font-family="${MONO}" font-size="11">Playwright · Pactum + Ajv · Newman · Jest · JMeter · OWASP ZAP · axe · Docker · GitHub Actions</text>
   ${stat(400, passed, 'tests passing')}
   ${stat(508, 5, 'browsers &amp; phones')}
   ${stat(648, '8/8', 'seeded faults detected')}

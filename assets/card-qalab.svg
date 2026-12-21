@@ -14,8 +14,8 @@
   <text x="24" y="48" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1">QA PROJECT · OPEN SOURCE · TESTED ON EVERY PUSH</text>
   <text x="24" y="84" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="26" font-weight="700">QA Lab</text>
   <text x="24" y="107" fill="#a3adbd" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="14">A wallet app tested at every layer</text>
-  <text x="24" y="131" fill="#8b96a8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Playwright · Pactum + Ajv · Newman · Jest · Docker · GitHub Actions</text>
-  <text x="400" y="84" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="700">261</text>
+  <text x="24" y="131" fill="#8b96a8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Playwright · Pactum + Ajv · Newman · Jest · JMeter · OWASP ZAP · axe · Docker · GitHub Actions</text>
+  <text x="400" y="84" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="700">318</text>
   <text x="400" y="106" fill="#a3adbd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">tests passing</text>
   <text x="508" y="84" fill="#eef2f7" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="700">5</text>
   <text x="508" y="106" fill="#a3adbd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">browsers &amp; phones</text>
